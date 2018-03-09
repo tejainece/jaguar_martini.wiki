@@ -1,6 +1,6 @@
 Martini does things a little different to conventional static site generators. Martini does not directly provide a CLI to generate static websites. It, rather, provides you tools to compose a CLI that suit your needs.
 
-Ideally, you static website using Martini would be composed of two parts:
+Ideally, a static website using Martini would be composed of two parts:
 + Generator
 + Content
 
