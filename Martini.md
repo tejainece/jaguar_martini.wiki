@@ -1,1 +1,0 @@
-Martini allows you to build static web pages by using right mix of HTML, markdown and Dart.
